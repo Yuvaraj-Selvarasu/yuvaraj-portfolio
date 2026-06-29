@@ -123,7 +123,7 @@ function applyTheme(isDark) {
 // download CV section
 
 const pdfUrl =
-  "https://raw.githubusercontent.com/Yuvaraj-Selvarasu/my-cv/main/My_CV.pdf";
+  "https://raw.githubusercontent.com/Yuvaraj-Selvarasu/my-cv/main/Yuvaraj_Selvarasu.pdf";
 
 function downloadPDF(button) {
   // Add animation class
